@@ -1,0 +1,15 @@
+# 🌐 Kadir Network Monitor
+
+Bu proje, yerel veya uzak ağdaki cihazların durumunu anlık olarak izleyen web tabanlı bir dashboard'dur. 
+
+### ✨ Özellikler
+- **Gerçek Zamanlı Takip:** ICMP paketleri ile cihazların aktifliğini ölçer.
+- **Modern UI:** Karanlık mod ve mobil uyumlu şık kart tasarımı.
+- **Otomatik Yenileme:** Her 30 saniyede bir durumu günceller.
+- **Hızlı Teşhis:** Erişilemeyen cihazları kırmızı renk ile anında raporlar.
+
+### 🛠 Kurulum ve Kullanım
+1. Projeyi indirin: `git clone https://github.com/Kadir/network-monitor.git`
+2. Kütüphaneleri yükleyin: `pip install -r requirements.txt`
+3. Çalıştırın: `python app.py`
+4. Tarayıcıdan giriş yapın: `http://localhost:5000`
